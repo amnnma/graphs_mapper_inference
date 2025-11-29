@@ -1,0 +1,10 @@
+# Paths to pre-built artifacts
+paths:
+  graph: ../data/derived/tmt_rxnorm_merged_graph.pt
+  metadata: ../data/derived/tmt_rxnorm_merged_nodes.json
+  checkpoint: ../checkpoints/best.pt
+
+# Inference options
+inference:
+  top_k: 10
+  rxnorm_vocabs: ["RxNorm", "RxNorm Extension"]

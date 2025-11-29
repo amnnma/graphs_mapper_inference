@@ -1,0 +1,9 @@
+# Keep this app git-clean by ignoring large artifacts
+data/
+checkpoints/
+*.pt
+*.log
+*.jsonl
+__pycache__/
+.DS_Store
+
